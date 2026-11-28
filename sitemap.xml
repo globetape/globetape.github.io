@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://globetape.github.io/</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://globetape.github.io/videos/</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://globetape.github.io/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://globetape.github.io/videos/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/series/</loc></url>
 <url><loc>https://globetape.github.io/about/</loc></url>
 <url><loc>https://globetape.github.io/places/</loc></url>
 <url><loc>https://globetape.github.io/facts/</loc></url>
 <url><loc>https://globetape.github.io/corrections/</loc></url>
+<url><loc>https://globetape.github.io/places/panama/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/places/africa/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://globetape.github.io/places/chile/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://globetape.github.io/places/greenland/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://globetape.github.io/places/korean-demilitarized-zone/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://globetape.github.io/places/lesotho/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://globetape.github.io/places/norway/</loc><lastmod>2026-11-23</lastmod></url>
-<url><loc>https://globetape.github.io/places/panama/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://globetape.github.io/places/russia/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://globetape.github.io/places/turkiye/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://globetape.github.io/places/ukraine/</loc><lastmod>2026-11-21</lastmod></url>
 <url><loc>https://globetape.github.io/places/united-states/</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://globetape.github.io/es/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://globetape.github.io/pt/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://globetape.github.io/fr/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://globetape.github.io/de/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/es/videos/panama-canal/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://globetape.github.io/pt/videos/panama-canal/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://globetape.github.io/fr/videos/panama-canal/</loc><lastmod>2026-11-27</lastmod></url>
@@ -65,9 +69,12 @@
 <url><loc>https://globetape.github.io/series/borders/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://globetape.github.io/series/oddities/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://globetape.github.io/series/truesize/</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://globetape.github.io/series/history/</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://globetape.github.io/series/history/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/series/riches/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://globetape.github.io/series/world-today/</loc></url>
+<url><loc>https://globetape.github.io/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod>
+  <image:image><image:loc>https://globetape.github.io/thumbs/panama-canal-s1.jpg</image:loc></image:image>
+  <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/panama-canal-s1.jpg</video:thumbnail_loc><video:title>Why Panama Separated From Colombia</video:title><video:description>How did Panama separate from Colombia in 1903? A train took Colombia's generals to Panama City, leaving their troops in Colón. Panama declared its separation that evening.</video:description><video:player_loc>https://www.youtube.com/embed/5zoK78NuNKg</video:player_loc><video:duration>38</video:duration><video:publication_date>2026-11-28T18:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
 <url><loc>https://globetape.github.io/videos/panama-canal/</loc><lastmod>2026-11-27</lastmod>
   <image:image><image:loc>https://globetape.github.io/thumbs/panama-canal.jpg</image:loc></image:image>
   <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/panama-canal.jpg</video:thumbnail_loc><video:title>How the US Got the Panama Canal (and Gave It Back)</video:title><video:description>Panama Canal history starts with a surprising map: a 1903 treaty gave the United States sweeping powers over a strip across Panama. The Canal Zone ended in 1979; the waterway itself was handed over in 1999.</video:description><video:player_loc>https://www.youtube.com/embed/jWkI3rAVd1s</video:player_loc><video:duration>501</video:duration><video:publication_date>2026-11-27T20:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>

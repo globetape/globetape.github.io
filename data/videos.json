@@ -8,9 +8,31 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-11-27T20:00:00Z",
-  "nextRelease": "2026-11-28T18:00:00Z",
+  "updated": "2026-11-28T18:00:00Z",
+  "nextRelease": "2026-11-29T18:00:00Z",
   "videos": [
+    {
+      "id": "panama-canal-s1",
+      "youtubeId": "5zoK78NuNKg",
+      "title": "Why Panama Separated From Colombia",
+      "format": "shorts",
+      "series": "history",
+      "published": "2026-11-28T18:00:00Z",
+      "duration": 38,
+      "place": {
+        "name": "Colón, Panama",
+        "country": "PA",
+        "lat": 9.3553,
+        "lon": -79.8974
+      },
+      "summary": "How did Panama separate from Colombia in 1903? A train took Colombia's generals to Panama City, leaving their troops in Colón. Panama declared its separation that evening.",
+      "url": "https://globetape.github.io/videos/panama-canal-s1/",
+      "sources": [
+        "Panama Canal Authority (ACP)",
+        "Office of the Historian, US Department of State",
+        "Encyclopaedia Britannica"
+      ]
+    },
     {
       "id": "panama-canal",
       "youtubeId": "jWkI3rAVd1s",

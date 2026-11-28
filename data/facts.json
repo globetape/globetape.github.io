@@ -3,6 +3,30 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "Independence from Spain",
+      "value": "28 November 1821",
+      "detail": "Panama declared independence and joined the republic known as Gran Colombia.",
+      "source": "Acta de Independencia del Istmo de Panamá",
+      "video": "https://globetape.github.io/videos/panama-canal-s1/",
+      "videoTitle": "Why Panama Separated From Colombia"
+    },
+    {
+      "label": "Separation from Colombia",
+      "value": "3 November 1903",
+      "detail": "Panama declared its separation after Colombian generals had crossed the isthmus without their troops.",
+      "source": "Panama Canal Authority",
+      "video": "https://globetape.github.io/videos/panama-canal-s1/",
+      "videoTitle": "Why Panama Separated From Colombia"
+    },
+    {
+      "label": "US recognition",
+      "value": "6 November 1903",
+      "detail": "The United States extended de facto recognition to Panama.",
+      "source": "Office of the Historian, US Department of State",
+      "video": "https://globetape.github.io/videos/panama-canal-s1/",
+      "videoTitle": "Why Panama Separated From Colombia"
+    },
+    {
       "label": "Atlantic entrance",
       "value": "≈ 40 km farther west",
       "detail": "The Atlantic entrance near Colón lies west of the Pacific entrance near Balboa.",
