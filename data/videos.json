@@ -8,9 +8,31 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-11-29T10:13:17Z",
-  "nextRelease": "2026-11-29T18:00:00Z",
+  "updated": "2026-11-29T18:00:00Z",
+  "nextRelease": "2026-11-30T18:00:00Z",
   "videos": [
+    {
+      "id": "panama-canal-s2",
+      "youtubeId": "5bsY-70OXJw",
+      "title": "The Panama Canal Runs the “Wrong” Way",
+      "format": "shorts",
+      "series": "history",
+      "published": "2026-11-29T18:00:00Z",
+      "duration": 26,
+      "place": {
+        "name": "Panama Canal, Atlantic Entrance",
+        "country": "PA",
+        "lat": 9.4004,
+        "lon": -79.918
+      },
+      "summary": "The Panama Canal's direction is surprising: ships go southeast from the Atlantic to the Pacific. The Atlantic entrance is about 40 km farther west.",
+      "url": "https://globetape.github.io/videos/panama-canal-s2/",
+      "sources": [
+        "Panama Canal Authority",
+        "Britannica",
+        "Hay–Bunau-Varilla Treaty (Yale)"
+      ]
+    },
     {
       "id": "world-today-2026-11-28-v",
       "youtubeId": "65KEc4OVZR0",

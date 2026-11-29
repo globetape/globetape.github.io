@@ -2,6 +2,56 @@
 
 Source: https://globetape.github.io/ · https://www.youtube.com/@globetape
 
+## The Panama Canal Runs the “Wrong” Way
+
+URL: https://globetape.github.io/videos/panama-canal-s2/
+YouTube: https://www.youtube.com/watch?v=5bsY-70OXJw
+Published: 2026-11-29 · Duration: 0:26 · Place: Panama Canal, Atlantic Entrance
+Short answer: The Panama Canal's direction is surprising: ships go southeast from the Atlantic to the Pacific. The Atlantic entrance is about 40 km farther west.
+
+Key facts:
+- Direction from Atlantic to Pacific: Generally southeast (The route bends, but the Panama Canal's Pacific end is east of its Atlantic end.) [source: Encyclopaedia Britannica]
+- Difference in longitude: ≈ 40 km east–west (Colón's Atlantic approach is around 79.918° W; the Pacific end near the Bridge of the Americas is around 79.565° W.) [source: OpenStreetMap geometry; Encyclopaedia Britannica]
+- Original Canal Zone width: 10 miles (≈ 16 km) (The treaty specified five miles on either side of the canal and excluded the two terminal cities.) [source: Hay–Bunau-Varilla Treaty, Article II (Avalon Project)]
+
+### Why Ships Head Southeast From the Atlantic to the Pacific
+
+A ship crossing the Panama Canal from the Atlantic to the Pacific sails generally southeast. That sounds wrong if you're picturing the two oceans on opposite sides of the Americas. But the Atlantic entrance at Colón is about 40 kilometres farther west than the Pacific end near Balboa. The local shape of Panama decides which way the ship goes.
+
+## Read the entrances, not the ocean names
+
+On a north-up map, locate Colón and the approach through Limón Bay on the Caribbean side. Now locate the Bridge of the Americas near the Pacific end. The Atlantic entrance is roughly 79.918° west, while the second point is roughly 79.565° west. A lower number in degrees west means that point is farther east. The exact number of kilometres depends on which endpoints you use, but the overall direction does not change.
+
+This is not a claim that every stretch of the canal runs southeast. The ship first goes roughly south from the Atlantic entrance. The route then bends through Gatún Lake and the cut through the continental divide before reaching the Pacific. Put one dot at either end, though, and the line from Atlantic to Pacific points southeast. In the other direction the overall heading reverses.
+
+## How does a ship cross the middle?
+
+It does not sail at sea level the whole way. The original canal uses a staircase of three chambers at Gatún to raise ships about 26 metres to the lake. The gates close behind the vessel, water flows into the chamber and the ship rises with the surface. After crossing the lake and the Culebra Cut, the ship descends toward the Pacific through Pedro Miguel and Miraflores. The map tells you the direction; the locks tell you how the journey is possible.
+
+## The strip you no longer see on the map
+
+The waterway once sat inside the Panama Canal Zone. The 1903 Hay–Bunau-Varilla Treaty specified a strip ten miles wide, about 16 kilometres. Colón and Panama City were excluded from the zone. The United States exercised the powers it would have as sovereign within the strip, which had its own governor, courts, schools and stamps. That makes the old boundary a different story from the line a ship follows.
+
+The Canal Zone was abolished in October 1979. The final transfer of the canal to Panama came at noon on 31 December 1999. A modern map shows one country on both sides of the route, but the ship still makes the same surprising crossing: it heads east as well as south to reach the Pacific. Next time you see a map of Panama, see whether you can spot that before drawing the route.
+
+FAQ:
+Q: Which direction is the Panama Canal from Atlantic to Pacific?
+A: Generally southeast. The route bends and starts roughly south from the Atlantic entrance.
+Q: Which Panama Canal entrance is farther west?
+A: The Atlantic entrance near Colón is about 40 kilometres farther west than the Pacific end near Balboa.
+Q: Was the Canal Zone the same as the canal?
+A: No. The canal is the waterway. The former Canal Zone was a wider area administered by the United States around it.
+
+Transcript:
+This ship is sailing from the Atlantic to the Pacific.
+And it's heading southeast.
+Here, the canal's Atlantic end lies about 40 kilometres west of its Pacific end.
+For 75 years, the land along this canal was run by the United States, as if it were the sovereign.
+A strip 16 kilometres wide, with its own governor, police, courts and schools. Even its own stamps.
+It cut Panama in two.
+
+Sources: Panama Canal Authority; Britannica; Hay–Bunau-Varilla Treaty (Yale)
+
 ## Los Angeles Hit by Strongest Quake Since 2014
 
 URL: https://globetape.github.io/videos/world-today-2026-11-28-v/

@@ -3,6 +3,30 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "Direction from Atlantic to Pacific",
+      "value": "Generally southeast",
+      "detail": "The route bends, but the Panama Canal's Pacific end is east of its Atlantic end.",
+      "source": "Encyclopaedia Britannica",
+      "video": "https://globetape.github.io/videos/panama-canal-s2/",
+      "videoTitle": "The Panama Canal Runs the “Wrong” Way"
+    },
+    {
+      "label": "Difference in longitude",
+      "value": "≈ 40 km east–west",
+      "detail": "Colón's Atlantic approach is around 79.918° W; the Pacific end near the Bridge of the Americas is around 79.565° W.",
+      "source": "OpenStreetMap geometry; Encyclopaedia Britannica",
+      "video": "https://globetape.github.io/videos/panama-canal-s2/",
+      "videoTitle": "The Panama Canal Runs the “Wrong” Way"
+    },
+    {
+      "label": "Original Canal Zone width",
+      "value": "10 miles (≈ 16 km)",
+      "detail": "The treaty specified five miles on either side of the canal and excluded the two terminal cities.",
+      "source": "Hay–Bunau-Varilla Treaty, Article II (Avalon Project)",
+      "video": "https://globetape.github.io/videos/panama-canal-s2/",
+      "videoTitle": "The Panama Canal Runs the “Wrong” Way"
+    },
+    {
       "label": "United States · Earthquake",
       "value": "M5 quake shakes los angeles",
       "detail": "It was centred just off Manhattan Beach, near Los Angeles.",
