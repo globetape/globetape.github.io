@@ -3,6 +3,62 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "United States · Earthquake",
+      "value": "M5 quake shakes los angeles",
+      "detail": "It was centred just off Manhattan Beach, near Los Angeles.",
+      "source": "USGS · NBC NEWS · AP",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
+      "label": "Falklands (Malvinas) · Oil",
+      "value": "Argentina loses falklands oil bid",
+      "detail": "A UN-backed sea law tribunal rejected Argentina's bid to halt an oil project there.",
+      "source": "ITLOS · BBC · AP",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
+      "label": "Albania · Protests",
+      "value": "Albania protest turns violent",
+      "detail": "Thousands rallied on Independence Day, demanding Prime Minister Edi Rama's resignation.",
+      "source": "AP · RTSH · AL JAZEERA",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
+      "label": "Israel · Politics",
+      "value": "Netanyahu offers rival top job",
+      "detail": "He proposed a unity government with Gadi Eisenkot serving first as prime minister.",
+      "source": "TIMES OF ISRAEL · REUTERS",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
+      "label": "Afghanistan · Explosion",
+      "value": "School blast kills 10 in kunar",
+      "detail": "The Interior Ministry said 10 people were killed and 110 wounded, most of them children.",
+      "source": "AP · AL JAZEERA · DW",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
+      "label": "Taiwan · Elections",
+      "value": "Kmt holds taipei in local vote",
+      "detail": "In Taipei, Chiang Wan-an of the opposition Kuomintang won a second term.",
+      "source": "CNA · BBC · RTI",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
+      "label": "Australia · Elections",
+      "value": "Coalition sweeps victoria vote",
+      "detail": "It ends 12 years of Labor government in the state.",
+      "source": "ABC · AL JAZEERA · SBS",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "videoTitle": "Los Angeles Hit by Strongest Quake Since 2014"
+    },
+    {
       "label": "Independence from Spain",
       "value": "28 November 1821",
       "detail": "Panama declared independence and joined the republic known as Gran Colombia.",

@@ -8,9 +8,33 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-11-28T18:00:00Z",
+  "updated": "2026-11-29T10:13:17Z",
   "nextRelease": "2026-11-29T18:00:00Z",
   "videos": [
+    {
+      "id": "world-today-2026-11-28-v",
+      "youtubeId": "65KEc4OVZR0",
+      "title": "Los Angeles Hit by Strongest Quake Since 2014",
+      "format": "short",
+      "series": "world-today",
+      "published": "2026-11-29T10:13:17Z",
+      "duration": 67,
+      "place": {
+        "name": "Epicentre",
+        "lat": 33.832,
+        "lon": -118.501,
+        "country": "US"
+      },
+      "summary": "A magnitude 5 quake shook Los Angeles. Plus: Argentina's Falklands oil bid, Netanyahu's offer to Eisenkot, a school blast in Afghanistan and Taiwan's local vote.",
+      "url": "https://globetape.github.io/videos/world-today-2026-11-28-v/",
+      "sources": [
+        "USGS · NBC NEWS · AP",
+        "ITLOS · BBC · AP",
+        "TIMES OF ISRAEL · REUTERS",
+        "AP · AL JAZEERA · DW",
+        "CNA · BBC · RTI"
+      ]
+    },
     {
       "id": "panama-canal-s1",
       "youtubeId": "5zoK78NuNKg",

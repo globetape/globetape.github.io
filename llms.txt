@@ -5,6 +5,7 @@
 Each video page on this site has the short answer, full transcript, chapters, sources and map credits. Neutral on wars and disputes: what happened and when. Full text of every transcript: https://globetape.github.io/llms-full.txt
 
 ## Videos
+- [Los Angeles Hit by Strongest Quake Since 2014](https://globetape.github.io/videos/world-today-2026-11-28-v/): A magnitude 5 quake shook Los Angeles. Plus: Argentina's Falklands oil bid, Netanyahu's offer to Eisenkot, a school blast in Afghanistan and Taiwan's local vote. (Short, 1:07, 2026-11-29, Epicentre; YouTube: https://www.youtube.com/watch?v=65KEc4OVZR0)
 - [Why Panama Separated From Colombia](https://globetape.github.io/videos/panama-canal-s1/): How did Panama separate from Colombia in 1903? A train took Colombia's generals to Panama City, leaving their troops in Colón. Panama declared its separation that evening. (Short, 0:38, 2026-11-28, Colón, Panama; YouTube: https://www.youtube.com/watch?v=5zoK78NuNKg)
 - [How the US Got the Panama Canal (and Gave It Back)](https://globetape.github.io/videos/panama-canal/): Panama Canal history starts with a surprising map: a 1903 treaty gave the United States sweeping powers over a strip across Panama. The Canal Zone ended in 1979; the waterway itself was handed over in 1999. (feature, 8:21, 2026-11-27, Panama Canal; YouTube: https://www.youtube.com/watch?v=jWkI3rAVd1s)
 - [Greenland Is Smaller Than You Think](https://globetape.github.io/videos/greenland-size/): What is Greenland's real size? 2.17 million km²: the world's largest island, yet smaller than Algeria (2.38 million km²). On a Mercator map it looks nearly 12 times bigger than Algeria, because the projection stretches land near the poles. (Short, 0:32, 2026-11-27, Greenland; YouTube: https://www.youtube.com/watch?v=c8n68ip57bg)
@@ -28,6 +29,7 @@ Each video page on this site has the short answer, full transcript, chapters, so
 
 ## Places
 - [Panama](https://globetape.github.io/places/panama/): Why Panama Separated From Colombia; How the US Got the Panama Canal (and Gave It Back)
+- [United States](https://globetape.github.io/places/united-states/): Los Angeles Hit by Strongest Quake Since 2014; Russia Sold Alaska for 2 Cents an Acre
 - [Africa](https://globetape.github.io/places/africa/): The True Size of Africa: US, India and EU Fit
 - [Chile](https://globetape.github.io/places/chile/): Chile Is Longer Than Lisbon to Moscow
 - [Greenland](https://globetape.github.io/places/greenland/): Greenland Is Smaller Than You Think
@@ -37,7 +39,6 @@ Each video page on this site has the short answer, full transcript, chapters, so
 - [Russia](https://globetape.github.io/places/russia/): Kaliningrad: Why Does Russia Own It?
 - [Türkiye](https://globetape.github.io/places/turkiye/): The Turkey Isn't From Türkiye, India or Peru
 - [Ukraine](https://globetape.github.io/places/ukraine/): How Much of Ukraine Does Russia Control?
-- [United States](https://globetape.github.io/places/united-states/): Russia Sold Alaska for 2 Cents an Acre
 
 ## Reference
 - [Fact file](https://globetape.github.io/facts/): every figure in our videos with its source (also JSON: https://globetape.github.io/data/facts.json, CC BY 4.0)

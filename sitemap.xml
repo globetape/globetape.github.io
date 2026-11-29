@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://globetape.github.io/</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://globetape.github.io/videos/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://globetape.github.io/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://globetape.github.io/videos/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://globetape.github.io/series/</loc></url>
 <url><loc>https://globetape.github.io/about/</loc></url>
 <url><loc>https://globetape.github.io/places/</loc></url>
 <url><loc>https://globetape.github.io/facts/</loc></url>
 <url><loc>https://globetape.github.io/corrections/</loc></url>
 <url><loc>https://globetape.github.io/places/panama/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://globetape.github.io/places/united-states/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://globetape.github.io/places/africa/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://globetape.github.io/places/chile/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://globetape.github.io/places/greenland/</loc><lastmod>2026-11-27</lastmod></url>
@@ -17,7 +18,6 @@
 <url><loc>https://globetape.github.io/places/russia/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://globetape.github.io/places/turkiye/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://globetape.github.io/places/ukraine/</loc><lastmod>2026-11-21</lastmod></url>
-<url><loc>https://globetape.github.io/places/united-states/</loc><lastmod>2026-11-22</lastmod></url>
 <url><loc>https://globetape.github.io/es/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/pt/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/fr/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod></url>
@@ -71,7 +71,10 @@
 <url><loc>https://globetape.github.io/series/truesize/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://globetape.github.io/series/history/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://globetape.github.io/series/riches/</loc><lastmod>2026-11-23</lastmod></url>
-<url><loc>https://globetape.github.io/series/world-today/</loc></url>
+<url><loc>https://globetape.github.io/series/world-today/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://globetape.github.io/videos/world-today-2026-11-28-v/</loc><lastmod>2026-11-29</lastmod>
+  <image:image><image:loc>https://globetape.github.io/thumbs/world-today-2026-11-28-v.jpg</image:loc></image:image>
+  <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/world-today-2026-11-28-v.jpg</video:thumbnail_loc><video:title>Los Angeles Hit by Strongest Quake Since 2014</video:title><video:description>A magnitude 5 quake shook Los Angeles. Plus: Argentina's Falklands oil bid, Netanyahu's offer to Eisenkot, a school blast in Afghanistan and Taiwan's local vote.</video:description><video:player_loc>https://www.youtube.com/embed/65KEc4OVZR0</video:player_loc><video:duration>67</video:duration><video:publication_date>2026-11-29T10:13:17Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
 <url><loc>https://globetape.github.io/videos/panama-canal-s1/</loc><lastmod>2026-11-28</lastmod>
   <image:image><image:loc>https://globetape.github.io/thumbs/panama-canal-s1.jpg</image:loc></image:image>
   <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/panama-canal-s1.jpg</video:thumbnail_loc><video:title>Why Panama Separated From Colombia</video:title><video:description>How did Panama separate from Colombia in 1903? A train took Colombia's generals to Panama City, leaving their troops in Colón. Panama declared its separation that evening.</video:description><video:player_loc>https://www.youtube.com/embed/5zoK78NuNKg</video:player_loc><video:duration>38</video:duration><video:publication_date>2026-11-28T18:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
