@@ -3,6 +3,62 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "Alaska · Earthquake",
+      "value": "M7.4 quake hits the aleutians",
+      "detail": "It struck near uninhabited Kiska Island.",
+      "source": "NTWC · AP · KUCB",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
+      "label": "Ecuador · Local Elections",
+      "value": "Correa's allies lead in quito",
+      "detail": "Turnout topped 80 percent, the electoral council said.",
+      "source": "DW (EFE) · EL UNIVERSO",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
+      "label": "Spain · General Election",
+      "value": "Spain's right wins majority",
+      "detail": "The People's Party won 132 seats and Vox 52, enough for a majority together.",
+      "source": "AP · EFE · BBC",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
+      "label": "Israel · Politics",
+      "value": "Netanyahu-eisenkot talks end",
+      "detail": "No further meetings are planned.",
+      "source": "AP · TIMES OF ISRAEL · REUTERS",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
+      "label": "Russia · Drone Attacks",
+      "value": "Russia claims 1,017 drones downed",
+      "detail": "Moscow reported over 1,000 for a second night.",
+      "source": "AP · KYIV POST",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
+      "label": "Pakistan · Balochistan",
+      "value": "Gunmen kill 11 coal miners",
+      "detail": "Police said the attackers stopped two vehicles and killed the miners.",
+      "source": "AP · DAWN · ARAB NEWS",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
+      "label": "North Korea · China",
+      "value": "Kim jong un to visit china",
+      "detail": "He will visit at Xi Jinping's invitation; no dates were given.",
+      "source": "KCNA · XINHUA · AP",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-29-v/",
+      "videoTitle": "Spain Election: Right-Wing Bloc Wins Majority"
+    },
+    {
       "label": "Direction from Atlantic to Pacific",
       "value": "Generally southeast",
       "detail": "The route bends, but the Panama Canal's Pacific end is east of its Atlantic end.",
