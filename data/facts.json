@@ -3,6 +3,150 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "Treaty of Tartu",
+      "value": "14 October 1920",
+      "detail": "Peace between Finland and Soviet Russia. It gave Finland Petsamo, about 10,000 km², \"in order that Finland might have access to the Arctic Ocean\".",
+      "source": "US Department of State, International Boundary Study No. 74 (1967)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Border distance from Leningrad, 1939",
+      "value": "32 km",
+      "detail": "Moscow argued this put Leningrad, the Soviet Union's second city, \"within the range of long-distance artillery\".",
+      "source": "Soviet memorandum of 14 October 1939, in Documents concerning Finnish-Soviet relations during the autumn 1939 (Finnish Ministry for Foreign Affairs, 1940)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Land Moscow asked for in October 1939",
+      "value": "2,761 km²",
+      "detail": "A strip of the Karelian Isthmus, islands in the Gulf of Finland, the western part of the Rybachy peninsula and a 30-year lease of Hanko. In return it offered 5,529 km² around Repola and Porajärvi, about twice as much.",
+      "source": "Soviet memorandum of 14 October 1939 (Finnish Ministry for Foreign Affairs, 1940)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Mainila shelling",
+      "value": "26 November 1939",
+      "detail": "Moscow blamed Finland. Most historians, Finnish and Russian, conclude the shelling was organised on the Soviet side.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Start of the Winter War",
+      "value": "30 November 1939",
+      "detail": "The Red Army crossed the border and Helsinki was bombed the same day.",
+      "source": "Embassy of Finland in the United States",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Population in 1939",
+      "value": "≈ 3.7 million vs ≈ 170 million",
+      "detail": "Finland against the Soviet Union: about forty-six times as many people.",
+      "source": "Statistics Finland · 1939 Soviet census (FRUS)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "League of Nations",
+      "value": "14 December 1939",
+      "detail": "The Soviet Union was expelled from the League of Nations.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Length of the Mannerheim Line",
+      "value": "≈ 130 km",
+      "detail": "More than half of it relied on lakes and rivers; it had only about 42 concrete machine-gun bunkers.",
+      "source": "Laaksonen (2005)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Moscow Peace Treaty",
+      "value": "12 March 1940",
+      "detail": "Signed at night; the ceasefire began at 11:00 Helsinki time on 13 March, after 105 days of war.",
+      "source": "Yle",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Deaths in the Winter War",
+      "value": "≈ 26,000 Finns · 126,000–170,000 Soviet",
+      "detail": "Finnish estimates range from 25,904 to 26,662; Soviet estimates from 126,875 (Krivosheev) to 167,976.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Land ceded in 1940",
+      "value": "≈ 35,000 km²",
+      "detail": "Roughly a tenth of Finland (8–11% depending on how waters are counted), about thirteen times what Moscow had asked for.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "People evacuated in 1940",
+      "value": "Over 400,000",
+      "detail": "The census of 31 December 1940 counted 406,800 evacuees from ceded Karelia, 5,430 from Salla and Kuusamo and about 5,000 from Hanko.",
+      "source": "Karjalan Liitto · Yle",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Continuation War",
+      "value": "25 June 1941 – 19 September 1944",
+      "detail": "Finland fought alongside Germany without a formal alliance, retook Viipuri and advanced beyond the 1939 border as far as Petrozavodsk.",
+      "source": "Embassy of Finland",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "War reparations",
+      "value": "300 million dollars",
+      "detail": "Set in 1938 dollars and paid in goods, about two-thirds machinery and ships. Reduced to 226.5 million in 1948; the last train left on 19 September 1952.",
+      "source": "Finnish Government (valtioneuvosto.fi) · Auer (1956)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Total land lost since 1939",
+      "value": "≈ 43,000 km²",
+      "detail": "42,933.9 km² of land, more than a tenth of Finland, confirmed by the Paris Peace Treaty of 10 February 1947.",
+      "source": "Official Statistics of Finland (SVT)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Porkkala lease",
+      "value": "1944 – 1956",
+      "detail": "A Soviet base about 30 km from Helsinki, leased for 50 years but returned on 26 January 1956, nearly 40 years early.",
+      "source": "Yle",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Finland–Russia border today",
+      "value": "≈ 1,340 km",
+      "detail": "NATO's border since 4 April 2023. All land crossings have been closed since 15 December 2023, and 200 km of fence have been completed.",
+      "source": "Finnish Border Guard (Raja) · Finnish Government (valtioneuvosto.fi)",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
+      "label": "Vyborg's population",
+      "value": "≈ 70,000",
+      "detail": "70,443 on 1 January 2025, fewer than the roughly 74,000 who lived in Finnish Viipuri in 1939.",
+      "source": "Rosstat",
+      "video": "https://globetape.github.io/videos/finland-winter-war/",
+      "videoTitle": "The Winter War: How Finland Lost a Tenth of Its Land"
+    },
+    {
       "label": "Alaska · Earthquake",
       "value": "M7.4 quake hits the aleutians",
       "detail": "It struck near uninhabited Kiska Island.",

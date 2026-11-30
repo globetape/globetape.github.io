@@ -8,9 +8,41 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-11-30T06:25:13Z",
-  "nextRelease": "2026-11-30T18:00:00Z",
+  "updated": "2026-11-30T18:00:00Z",
+  "nextRelease": "2026-11-30T20:00:00Z",
   "videos": [
+    {
+      "id": "finland-winter-war",
+      "youtubeId": "AQl7bsP2KBI",
+      "title": "The Winter War: How Finland Lost a Tenth of Its Land",
+      "format": "long",
+      "series": "history",
+      "published": "2026-11-30T18:00:00Z",
+      "duration": 497,
+      "place": {
+        "name": "Vyborg",
+        "country": "RU",
+        "lat": 60.71,
+        "lon": 28.75
+      },
+      "summary": "The Winter War lasted 105 days. Finland was never conquered and Helsinki was never taken, yet in March 1940 it handed over Viipuri and about a tenth of its land, thirteen times what Stalin had asked for. In 1944 the border moved again.",
+      "url": "https://globetape.github.io/videos/finland-winter-war/",
+      "sources": [
+        "Documents concerning Finnish-Soviet relations, autumn 1939 (Ministry for Foreign Affairs of Finland, 1940)",
+        "US Office of the Historian (FRUS 1939)",
+        "Nazi-Soviet Pact secret protocol, 1939 (Avalon Project, Yale Law School)",
+        "US Department of State, International Boundary Study No. 74 (Finland–USSR)",
+        "Statistics Finland",
+        "Yle (Finnish Broadcasting Company)",
+        "Finnish Border Guard (Raja)",
+        "Finnish Government (valtioneuvosto.fi)",
+        "Embassy of Finland in Washington",
+        "Karjalan Liitto (Karelian League)",
+        "Institute for the Languages of Finland (Kotus)",
+        "Encyclopaedia Britannica",
+        "Rosstat (Russian Federal State Statistics Service)"
+      ]
+    },
     {
       "id": "world-today-2026-11-29-v",
       "youtubeId": "yBIL3NHiw9g",

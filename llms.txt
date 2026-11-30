@@ -5,6 +5,7 @@
 Each video page on this site has the short answer, full transcript, chapters, sources and map credits. Neutral on wars and disputes: what happened and when. Full text of every transcript: https://globetape.github.io/llms-full.txt
 
 ## Videos
+- [The Winter War: How Finland Lost a Tenth of Its Land](https://globetape.github.io/videos/finland-winter-war/): The Winter War lasted 105 days. Finland was never conquered and Helsinki was never taken, yet in March 1940 it handed over Viipuri and about a tenth of its land, thirteen times what Stalin had asked for. In 1944 the border moved again. (feature, 8:17, 2026-11-30, Vyborg; YouTube: https://www.youtube.com/watch?v=AQl7bsP2KBI)
 - [Spain Election: Right-Wing Bloc Wins Majority](https://globetape.github.io/videos/world-today-2026-11-29-v/): Spain's right won a majority as Pedro Sánchez conceded. Plus: Israel's unity talks end without a deal, Russia's 1,017-drone claim, Kim Jong Un's China trip and a 7.4 quake in Alaska. (Short, 1:04, 2026-11-30, Madrid; YouTube: https://www.youtube.com/watch?v=yBIL3NHiw9g)
 - [The Panama Canal Runs the “Wrong” Way](https://globetape.github.io/videos/panama-canal-s2/): The Panama Canal's direction is surprising: ships go southeast from the Atlantic to the Pacific. The Atlantic entrance is about 40 km farther west. (Short, 0:26, 2026-11-29, Panama Canal, Atlantic Entrance; YouTube: https://www.youtube.com/watch?v=5bsY-70OXJw)
 - [Los Angeles Hit by Strongest Quake Since 2014](https://globetape.github.io/videos/world-today-2026-11-28-v/): A magnitude 5 quake shook Los Angeles. Plus: Argentina's Falklands oil bid, Netanyahu's offer to Eisenkot, a school blast in Afghanistan and Taiwan's local vote. (Short, 1:07, 2026-11-29, Epicentre; YouTube: https://www.youtube.com/watch?v=65KEc4OVZR0)
@@ -31,6 +32,7 @@ Each video page on this site has the short answer, full transcript, chapters, so
 
 ## Places
 - [Panama](https://globetape.github.io/places/panama/): The Panama Canal Runs the “Wrong” Way; Why Panama Separated From Colombia; How the US Got the Panama Canal (and Gave It Back)
+- [Russia](https://globetape.github.io/places/russia/): The Winter War: How Finland Lost a Tenth of Its Land; Kaliningrad: Why Does Russia Own It?
 - [United States](https://globetape.github.io/places/united-states/): Los Angeles Hit by Strongest Quake Since 2014; Russia Sold Alaska for 2 Cents an Acre
 - [Africa](https://globetape.github.io/places/africa/): The True Size of Africa: US, India and EU Fit
 - [Chile](https://globetape.github.io/places/chile/): Chile Is Longer Than Lisbon to Moscow
@@ -38,7 +40,6 @@ Each video page on this site has the short answer, full transcript, chapters, so
 - [Korean Demilitarized Zone](https://globetape.github.io/places/korean-demilitarized-zone/): Did the Korean War Ever Really End?
 - [Lesotho](https://globetape.github.io/places/lesotho/): Lesotho: The Country Inside South Africa
 - [Norway](https://globetape.github.io/places/norway/): Why Is Norway Richer Than Sweden?
-- [Russia](https://globetape.github.io/places/russia/): Kaliningrad: Why Does Russia Own It?
 - [Spain](https://globetape.github.io/places/spain/): Spain Election: Right-Wing Bloc Wins Majority
 - [Türkiye](https://globetape.github.io/places/turkiye/): The Turkey Isn't From Türkiye, India or Peru
 - [Ukraine](https://globetape.github.io/places/ukraine/): How Much of Ukraine Does Russia Control?
