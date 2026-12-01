@@ -8,9 +8,55 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-11-30T18:00:00Z",
-  "nextRelease": "2026-11-30T20:00:00Z",
+  "updated": "2026-12-01T05:23:18Z",
+  "nextRelease": "2026-12-03T18:00:00Z",
   "videos": [
+    {
+      "id": "world-today-2026-11-30-v",
+      "youtubeId": "j7TMoFamI5A",
+      "title": "Pedro Sánchez Quits as Spain's Socialist Leader",
+      "format": "short",
+      "series": "world-today",
+      "published": "2026-12-01T05:23:18Z",
+      "duration": 68,
+      "place": {
+        "name": "Madrid",
+        "lat": 40.417,
+        "lon": -3.703,
+        "country": "ES"
+      },
+      "summary": "Pedro Sánchez quits as Spain's Socialist leader. Plus: a 6.8 quake in Mexico, Gaza's stabilisation force, Kim Jong Un's train to China and Duterte's ICC trial.",
+      "url": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "sources": [
+        "AP · REUTERS · BBC MUNDO",
+        "AP · EL PAÍS · AL JAZEERA",
+        "AL JAZEERA · NBC NEWS",
+        "KCNA · YONHAP · CNA",
+        "ICC · BBC · REUTERS"
+      ]
+    },
+    {
+      "id": "finland-winter-war-s1",
+      "youtubeId": "sO50lWkl-eM",
+      "title": "Why Is It Called a Molotov Cocktail?",
+      "format": "shorts",
+      "series": "history",
+      "published": "2026-11-30T20:00:00Z",
+      "duration": 36,
+      "place": {
+        "name": "Karelian Isthmus",
+        "country": "RU",
+        "lat": 60.55,
+        "lon": 29.3
+      },
+      "summary": "Why is it called a Molotov cocktail? In the 1939–40 Winter War, Molotov claimed Soviet planes were dropping bread. Finns called the cluster bombs \"Molotov's bread baskets\", and their petrol bombs the drink to go with them.",
+      "url": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "sources": [
+        "National Geographic",
+        "Encyclopaedia Britannica",
+        "Lasse Laaksonen (2005)"
+      ]
+    },
     {
       "id": "finland-winter-war",
       "youtubeId": "AQl7bsP2KBI",

@@ -3,6 +3,102 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "United States · Storm",
+      "value": "Storm prompts la evacuations",
+      "detail": "Officials ordered about 215 properties near recent wildfire burn scars to evacuate, fearing mudslides.",
+      "source": "LAFD · CALMATTERS · NBC LA",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "videoTitle": "Pedro Sánchez Quits as Spain's Socialist Leader"
+    },
+    {
+      "label": "Mexico · Earthquake",
+      "value": "M6.8 quake shakes southern mexico",
+      "detail": "The US Geological Survey put it 145 kilometres deep.",
+      "source": "AP · REUTERS · BBC MUNDO",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "videoTitle": "Pedro Sánchez Quits as Spain's Socialist Leader"
+    },
+    {
+      "label": "Spain · Politics",
+      "value": "Sánchez quits as party leader",
+      "detail": "The day before, the right won a majority.",
+      "source": "AP · EL PAÍS · AL JAZEERA",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "videoTitle": "Pedro Sánchez Quits as Spain's Socialist Leader"
+    },
+    {
+      "label": "Gaza · Ceasefire",
+      "value": "Gaza force mobilised, un told",
+      "detail": "Israel approved an initial pilot on Sunday, with one stated mission: disarming Hamas.",
+      "source": "AL JAZEERA · NBC NEWS",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "videoTitle": "Pedro Sánchez Quits as Spain's Socialist Leader"
+    },
+    {
+      "label": "North Korea · China",
+      "value": "Kim heads to china by train",
+      "detail": "Xinhua calls it a state visit, the first by a North Korean leader since 1982.",
+      "source": "KCNA · YONHAP · CNA",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "videoTitle": "Pedro Sánchez Quits as Spain's Socialist Leader"
+    },
+    {
+      "label": "Philippines · Icc Trial",
+      "value": "Duterte pleads not guilty at icc",
+      "detail": "Rodrigo Duterte, 81, pleaded not guilty to three counts of crimes against humanity.",
+      "source": "ICC · BBC · REUTERS",
+      "video": "https://globetape.github.io/videos/world-today-2026-11-30-v/",
+      "videoTitle": "Pedro Sánchez Quits as Spain's Socialist Leader"
+    },
+    {
+      "label": "\"Molotov's bread baskets\"",
+      "value": "RRAB-3 cluster bombs",
+      "detail": "Molotov claimed Soviet planes were dropping bread, not bombs; Finns named the cluster bombs after him.",
+      "source": "National Geographic",
+      "video": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "videoTitle": "Why Is It Called a Molotov Cocktail?"
+    },
+    {
+      "label": "Molotov cocktail",
+      "value": "The name, not the weapon",
+      "detail": "Finns called their petrol bombs the drink to go with Molotov's bread. The weapon itself had already been used in the Spanish Civil War.",
+      "source": "National Geographic",
+      "video": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "videoTitle": "Why Is It Called a Molotov Cocktail?"
+    },
+    {
+      "label": "Length of the Mannerheim Line",
+      "value": "≈ 130 km",
+      "detail": "Across the Karelian Isthmus, between Lake Ladoga and the Gulf of Finland. Estimates run from 132 to 135 km.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "videoTitle": "Why Is It Called a Molotov Cocktail?"
+    },
+    {
+      "label": "Concrete machine-gun bunkers",
+      "value": "About 42",
+      "detail": "In the whole position. More than half of the line relied on lakes and rivers.",
+      "source": "Laaksonen (2005)",
+      "video": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "videoTitle": "Why Is It Called a Molotov Cocktail?"
+    },
+    {
+      "label": "Carl Gustaf Mannerheim",
+      "value": "Russian army officer from 1889",
+      "detail": "Finland's commander had risen to lieutenant general in the Russian imperial army. The press named the line after him in 1939.",
+      "source": "Encyclopaedia Britannica",
+      "video": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "videoTitle": "Why Is It Called a Molotov Cocktail?"
+    },
+    {
+      "label": "Coldest reading on the isthmus",
+      "value": "−43 °C",
+      "detail": "Recorded on 16 January 1940, in an exceptionally cold winter.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/finland-winter-war-s1/",
+      "videoTitle": "Why Is It Called a Molotov Cocktail?"
+    },
+    {
       "label": "Treaty of Tartu",
       "value": "14 October 1920",
       "detail": "Peace between Finland and Soviet Russia. It gave Finland Petsamo, about 10,000 km², \"in order that Finland might have access to the Arctic Ocean\".",
