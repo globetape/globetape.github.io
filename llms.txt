@@ -5,6 +5,7 @@
 Each video page on this site has the short answer, full transcript, chapters, sources and map credits. Neutral on wars and disputes: what happened and when. Full text of every transcript: https://globetape.github.io/llms-full.txt
 
 ## Videos
+- [Why Was Germany Divided? The Lines Were Drawn in 1944](https://globetape.github.io/videos/germany-split/): Why was Germany divided? The lines were drawn in London in September 1944, eight months before the war in Europe ended. The Allies cut Germany into four occupation zones, the zones became two states in 1949, and only in 1990 did East and West Germany become one again. (feature, 8:21, 2026-12-03, Germany; YouTube: https://www.youtube.com/watch?v=SB74kxp_0kc)
 - [Pedro Sánchez Quits as Spain's Socialist Leader](https://globetape.github.io/videos/world-today-2026-11-30-v/): Pedro Sánchez quits as Spain's Socialist leader. Plus: a 6.8 quake in Mexico, Gaza's stabilisation force, Kim Jong Un's train to China and Duterte's ICC trial. (Short, 1:08, 2026-12-01, Madrid; YouTube: https://www.youtube.com/watch?v=j7TMoFamI5A)
 - [Why Is It Called a Molotov Cocktail?](https://globetape.github.io/videos/finland-winter-war-s1/): Why is it called a Molotov cocktail? In the 1939–40 Winter War, Molotov claimed Soviet planes were dropping bread. Finns called the cluster bombs "Molotov's bread baskets", and their petrol bombs the drink to go with them. (Short, 0:36, 2026-11-30, Karelian Isthmus; YouTube: https://www.youtube.com/watch?v=sO50lWkl-eM)
 - [The Winter War: How Finland Lost a Tenth of Its Land](https://globetape.github.io/videos/finland-winter-war/): The Winter War lasted 105 days. Finland was never conquered and Helsinki was never taken, yet in March 1940 it handed over Viipuri and about a tenth of its land, thirteen times what Stalin had asked for. In 1944 the border moved again. (feature, 8:17, 2026-11-30, Vyborg; YouTube: https://www.youtube.com/watch?v=AQl7bsP2KBI)
@@ -39,6 +40,7 @@ Each video page on this site has the short answer, full transcript, chapters, so
 - [United States](https://globetape.github.io/places/united-states/): Los Angeles Hit by Strongest Quake Since 2014; Russia Sold Alaska for 2 Cents an Acre
 - [Africa](https://globetape.github.io/places/africa/): The True Size of Africa: US, India and EU Fit
 - [Chile](https://globetape.github.io/places/chile/): Chile Is Longer Than Lisbon to Moscow
+- [Germany](https://globetape.github.io/places/germany/): Why Was Germany Divided? The Lines Were Drawn in 1944
 - [Greenland](https://globetape.github.io/places/greenland/): Greenland Is Smaller Than You Think
 - [Korean Demilitarized Zone](https://globetape.github.io/places/korean-demilitarized-zone/): Did the Korean War Ever Really End?
 - [Lesotho](https://globetape.github.io/places/lesotho/): Lesotho: The Country Inside South Africa

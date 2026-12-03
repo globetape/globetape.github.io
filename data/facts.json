@@ -3,6 +3,150 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "When the zones were first drawn",
+      "value": "12 September 1944",
+      "detail": "The European Advisory Commission's London Protocol set out the first occupation zones, almost eight months before the war in Europe ended.",
+      "source": "London Protocol of the European Advisory Commission, 1944 (US Office of the Historian, FRUS)",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Land east of the Oder–Neisse line",
+      "value": "≈ 114,000 km²",
+      "detail": "About a quarter of Germany's 1937 territory, placed under Polish administration at Potsdam in 1945, except the Königsberg area, which went to the Soviet Union.",
+      "source": "Potsdam Protocol, 1945 (Avalon Project, Yale Law School)",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Germans who fled or were expelled",
+      "value": "12–14 million",
+      "detail": "The commonly cited range for Germans who fled or were expelled from across Central and Eastern Europe after the war.",
+      "source": "Bundesarchiv · Federal Agency for Civic Education (bpb)",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Soviet occupation zone",
+      "value": "107,173 km²",
+      "detail": "Almost exactly the size of the American zone, according to the census of October 1946.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "American occupation zone",
+      "value": "107,459 km²",
+      "detail": "Included Bremen, a port enclave inside the British zone (1946 census figures).",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "British zone population",
+      "value": "22.3 million",
+      "detail": "The most populous zone in the 1946 census, home to the industrial Ruhr.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "French occupation zone",
+      "value": "40,216 km²",
+      "detail": "The smallest zone (area without the Saar), carved out of the American and British zones after Yalta.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Berlin Blockade",
+      "value": "24 June 1948 – 12 May 1949",
+      "detail": "Land access to West Berlin was cut days after the Deutsche Mark was introduced in the Western zones; the airlift kept flying until 30 September 1949.",
+      "source": "Bundesarchiv · Federal Agency for Civic Education (bpb)",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Berlin Airlift in total",
+      "value": "≈ 278,000 flights · 2.3 million tons",
+      "detail": "Nearly two-thirds of the cargo flown into West Berlin was coal.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Airlift record day",
+      "value": "1,398 flights in 24 hours",
+      "detail": "At Easter 1949 (15–16 April), a plane landed in West Berlin about every minute.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Two German states founded",
+      "value": "23 May and 7 October 1949",
+      "detail": "The Federal Republic of Germany was founded in May from the three Western zones; the German Democratic Republic followed in October in the Soviet zone.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Saar referendum",
+      "value": "67.7% No",
+      "detail": "In October 1955, Saar voters rejected a European status for the region; the Saar joined West Germany on 1 January 1957.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Length of the inner German border",
+      "value": "Nearly 1,400 km",
+      "detail": "East Germany sealed it in May 1952, with a five-kilometre restricted zone along its length.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "People who left East Germany, 1949–1961",
+      "value": "≈ 2.7 million",
+      "detail": "After 1952, about two in three came through Berlin.",
+      "source": "Bundesarchiv · Federal Agency for Civic Education (bpb)",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Length of the Berlin Wall",
+      "value": "155 km",
+      "detail": "Only about 43 km ran between East and West Berlin; about 112 km went around the outside of West Berlin.",
+      "source": "Berlin Wall Foundation · Chronik der Mauer",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Deaths at the Berlin Wall",
+      "value": "At least 140",
+      "detail": "The reference figure for people who died at the Wall between 1961 and 1989.",
+      "source": "Berlin Wall Foundation · Chronik der Mauer",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Two Plus Four Treaty",
+      "value": "12 September 1990",
+      "detail": "Signed in Moscow, it ended the four powers' rights over Germany and fixed its borders; unification followed on 3 October 1990.",
+      "source": "Treaty on the Final Settlement with Respect to Germany, 1990",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
+      "label": "Average gross monthly pay, 2025",
+      "value": "West €4,961 · East €4,121",
+      "detail": "Full-time workers in the former West (with Berlin) still earn about 20% more than in the East.",
+      "source": "Federal Statistical Office of Germany (Destatis)",
+      "video": "https://globetape.github.io/videos/germany-split/",
+      "videoTitle": "Why Was Germany Divided? The Lines Were Drawn in 1944"
+    },
+    {
       "label": "United States · Storm",
       "value": "Storm prompts la evacuations",
       "detail": "Officials ordered about 215 properties near recent wildfire burn scars to evacuate, fearing mudslides.",

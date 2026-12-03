@@ -8,9 +8,37 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-12-01T05:23:18Z",
-  "nextRelease": "2026-12-03T18:00:00Z",
+  "updated": "2026-12-03T18:00:00Z",
+  "nextRelease": "2026-12-03T20:00:00Z",
   "videos": [
+    {
+      "id": "germany-split",
+      "youtubeId": "SB74kxp_0kc",
+      "title": "Why Was Germany Divided? The Lines Were Drawn in 1944",
+      "format": "long",
+      "series": "history",
+      "published": "2026-12-03T18:00:00Z",
+      "duration": 501,
+      "place": {
+        "name": "Germany",
+        "country": "DE",
+        "lat": 51.2,
+        "lon": 10.4
+      },
+      "summary": "Why was Germany divided? The lines were drawn in London in September 1944, eight months before the war in Europe ended. The Allies cut Germany into four occupation zones, the zones became two states in 1949, and only in 1990 did East and West Germany become one again.",
+      "url": "https://globetape.github.io/videos/germany-split/",
+      "sources": [
+        "Potsdam Protocol, 1945 (Avalon Project, Yale Law School)",
+        "London Protocol of the European Advisory Commission, 1944 (US Office of the Historian, FRUS)",
+        "US Army Center of Military History",
+        "Federal Statistical Office of Germany (Destatis)",
+        "Bundesarchiv · Federal Agency for Civic Education (bpb)",
+        "Berlin Wall Foundation · Chronik der Mauer",
+        "Treaty on the Final Settlement with Respect to Germany, 1990",
+        "Museum Berlin-Karlshorst · Deutscher Bundestag",
+        "NASA Earth Observatory / ISS Crew Earth Observations"
+      ]
+    },
     {
       "id": "world-today-2026-11-30-v",
       "youtubeId": "j7TMoFamI5A",
