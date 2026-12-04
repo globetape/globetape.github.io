@@ -8,9 +8,30 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-12-03T18:00:00Z",
-  "nextRelease": "2026-12-03T20:00:00Z",
+  "updated": "2026-12-03T20:00:00Z",
+  "nextRelease": "2026-12-05T18:00:00Z",
   "videos": [
+    {
+      "id": "germany-split-s1",
+      "youtubeId": "JOOCQKFDYyk",
+      "title": "Who Drew Germany's Four Zones?",
+      "format": "shorts",
+      "series": "history",
+      "published": "2026-12-03T20:00:00Z",
+      "duration": 27,
+      "place": {
+        "name": "Bremen",
+        "country": "DE",
+        "lat": 53.1,
+        "lon": 8.8
+      },
+      "summary": "Germany's occupation zones were drawn in London in September 1944, before WW2 ended, along old German state borders. Three zones at first; France got a fourth after Yalta, and the US kept a port: Bremen.",
+      "url": "https://globetape.github.io/videos/germany-split-s1/",
+      "sources": [
+        "US Office of the Historian (FRUS)",
+        "US Army Center of Military History"
+      ]
+    },
     {
       "id": "germany-split",
       "youtubeId": "SB74kxp_0kc",

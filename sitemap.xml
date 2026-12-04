@@ -9,17 +9,21 @@
 <url><loc>https://globetape.github.io/corrections/</loc></url>
 <url><loc>https://globetape.github.io/places/panama/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://globetape.github.io/places/russia/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://globetape.github.io/places/germany/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/places/spain/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://globetape.github.io/places/united-states/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://globetape.github.io/places/africa/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://globetape.github.io/places/chile/</loc><lastmod>2026-11-24</lastmod></url>
-<url><loc>https://globetape.github.io/places/germany/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/places/greenland/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://globetape.github.io/places/korean-demilitarized-zone/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://globetape.github.io/places/lesotho/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://globetape.github.io/places/norway/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://globetape.github.io/places/turkiye/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://globetape.github.io/places/ukraine/</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://globetape.github.io/es/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://globetape.github.io/pt/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://globetape.github.io/fr/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://globetape.github.io/de/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/es/videos/germany-split/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/pt/videos/germany-split/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/fr/videos/germany-split/</loc><lastmod>2026-12-03</lastmod></url>
@@ -90,6 +94,9 @@
 <url><loc>https://globetape.github.io/series/history/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/series/riches/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://globetape.github.io/series/world-today/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://globetape.github.io/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod>
+  <image:image><image:loc>https://globetape.github.io/thumbs/germany-split-s1.jpg</image:loc></image:image>
+  <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/germany-split-s1.jpg</video:thumbnail_loc><video:title>Who Drew Germany's Four Zones?</video:title><video:description>Germany's occupation zones were drawn in London in September 1944, before WW2 ended, along old German state borders. Three zones at first; France got a fourth after Yalta, and the US kept a port: Bremen.</video:description><video:player_loc>https://www.youtube.com/embed/JOOCQKFDYyk</video:player_loc><video:duration>27</video:duration><video:publication_date>2026-12-03T20:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
 <url><loc>https://globetape.github.io/videos/germany-split/</loc><lastmod>2026-12-03</lastmod>
   <image:image><image:loc>https://globetape.github.io/thumbs/germany-split.jpg</image:loc></image:image>
   <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/germany-split.jpg</video:thumbnail_loc><video:title>Why Was Germany Divided? The Lines Were Drawn in 1944</video:title><video:description>Why was Germany divided? The lines were drawn in London in September 1944, eight months before the war in Europe ended. The Allies cut Germany into four occupation zones, the zones became two states in 1949, and only in 1990 did East and West Germany become one again.</video:description><video:player_loc>https://www.youtube.com/embed/SB74kxp_0kc</video:player_loc><video:duration>501</video:duration><video:publication_date>2026-12-03T18:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>

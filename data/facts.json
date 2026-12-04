@@ -3,6 +3,54 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "First zone plan",
+      "value": "12 September 1944",
+      "detail": "The Allies' European Advisory Commission set out the first occupation plan in London, about eight months before the war in Europe ended.",
+      "source": "US Office of the Historian (FRUS)",
+      "video": "https://globetape.github.io/videos/germany-split-s1/",
+      "videoTitle": "Who Drew Germany's Four Zones?"
+    },
+    {
+      "label": "Starting map",
+      "value": "Germany's 1937 frontiers",
+      "detail": "The plan was based on Germany within its borders as they were on 31 December 1937.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split-s1/",
+      "videoTitle": "Who Drew Germany's Four Zones?"
+    },
+    {
+      "label": "Zones in the first plan",
+      "value": "3",
+      "detail": "The Soviet Union took the east, Britain the northwest and the United States the southwest.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split-s1/",
+      "videoTitle": "Who Drew Germany's Four Zones?"
+    },
+    {
+      "label": "How the lines were drawn",
+      "value": "Old state and provincial borders",
+      "detail": "The Soviet zone followed existing boundaries such as the western frontiers of Mecklenburg, Anhalt, the Prussian province of Saxony and Thuringia.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split-s1/",
+      "videoTitle": "Who Drew Germany's Four Zones?"
+    },
+    {
+      "label": "France joins",
+      "value": "Yalta, February 1945",
+      "detail": "The Big Three agreed to make room for a French zone, cut out of the American and British ones.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split-s1/",
+      "videoTitle": "Who Drew Germany's Four Zones?"
+    },
+    {
+      "label": "American port enclave",
+      "value": "Bremen",
+      "detail": "A second protocol of 14 November 1944 gave the United States Bremen and Bremerhaven, a supply port inside the British zone.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split-s1/",
+      "videoTitle": "Who Drew Germany's Four Zones?"
+    },
+    {
       "label": "When the zones were first drawn",
       "value": "12 September 1944",
       "detail": "The European Advisory Commission's London Protocol set out the first occupation zones, almost eight months before the war in Europe ended.",
