@@ -8,9 +8,31 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-12-03T20:00:00Z",
-  "nextRelease": "2026-12-05T18:00:00Z",
+  "updated": "2026-12-05T18:00:00Z",
+  "nextRelease": "2026-12-06T18:00:00Z",
   "videos": [
+    {
+      "id": "finland-winter-war-s2",
+      "youtubeId": "YWmuZQ5E7Dg",
+      "title": "Why Finland Rents a Canal From Russia",
+      "format": "shorts",
+      "series": "history",
+      "published": "2026-12-05T18:00:00Z",
+      "duration": 33,
+      "place": {
+        "name": "Saimaa Canal",
+        "lat": 60.9,
+        "lon": 28.5
+      },
+      "summary": "The Saimaa Canal runs from Finland to Vyborg Bay, and half of it is in Russia. Finland has leased that half since 1962, now until 2062, for about €1.2 million a year, though no cargo ship has used it since 2022.",
+      "url": "https://globetape.github.io/videos/finland-winter-war-s2/",
+      "sources": [
+        "Yle",
+        "Finnish Border Guard (Raja)",
+        "Finnish Government",
+        "Rosstat"
+      ]
+    },
     {
       "id": "germany-split-s1",
       "youtubeId": "JOOCQKFDYyk",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://globetape.github.io/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://globetape.github.io/videos/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://globetape.github.io/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://globetape.github.io/videos/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://globetape.github.io/series/</loc></url>
 <url><loc>https://globetape.github.io/about/</loc></url>
 <url><loc>https://globetape.github.io/places/</loc></url>
@@ -18,8 +18,13 @@
 <url><loc>https://globetape.github.io/places/korean-demilitarized-zone/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://globetape.github.io/places/lesotho/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://globetape.github.io/places/norway/</loc><lastmod>2026-11-23</lastmod></url>
+<url><loc>https://globetape.github.io/places/saimaa-canal/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://globetape.github.io/places/turkiye/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://globetape.github.io/places/ukraine/</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://globetape.github.io/es/videos/finland-winter-war-s2/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://globetape.github.io/pt/videos/finland-winter-war-s2/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://globetape.github.io/fr/videos/finland-winter-war-s2/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://globetape.github.io/de/videos/finland-winter-war-s2/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://globetape.github.io/es/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/pt/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://globetape.github.io/fr/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod></url>
@@ -91,9 +96,12 @@
 <url><loc>https://globetape.github.io/series/borders/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://globetape.github.io/series/oddities/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://globetape.github.io/series/truesize/</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://globetape.github.io/series/history/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://globetape.github.io/series/history/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://globetape.github.io/series/riches/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://globetape.github.io/series/world-today/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://globetape.github.io/videos/finland-winter-war-s2/</loc><lastmod>2026-12-05</lastmod>
+  <image:image><image:loc>https://globetape.github.io/thumbs/finland-winter-war-s2.jpg</image:loc></image:image>
+  <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/finland-winter-war-s2.jpg</video:thumbnail_loc><video:title>Why Finland Rents a Canal From Russia</video:title><video:description>The Saimaa Canal runs from Finland to Vyborg Bay, and half of it is in Russia. Finland has leased that half since 1962, now until 2062, for about €1.2 million a year, though no cargo ship has used it since 2022.</video:description><video:player_loc>https://www.youtube.com/embed/YWmuZQ5E7Dg</video:player_loc><video:duration>33</video:duration><video:publication_date>2026-12-05T18:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
 <url><loc>https://globetape.github.io/videos/germany-split-s1/</loc><lastmod>2026-12-03</lastmod>
   <image:image><image:loc>https://globetape.github.io/thumbs/germany-split-s1.jpg</image:loc></image:image>
   <video:video><video:thumbnail_loc>https://globetape.github.io/thumbs/germany-split-s1.jpg</video:thumbnail_loc><video:title>Who Drew Germany's Four Zones?</video:title><video:description>Germany's occupation zones were drawn in London in September 1944, before WW2 ended, along old German state borders. Three zones at first; France got a fourth after Yalta, and the US kept a port: Bremen.</video:description><video:player_loc>https://www.youtube.com/embed/JOOCQKFDYyk</video:player_loc><video:duration>27</video:duration><video:publication_date>2026-12-03T20:00:00Z</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>

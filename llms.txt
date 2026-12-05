@@ -5,6 +5,7 @@
 Each video page on this site has the short answer, full transcript, chapters, sources and map credits. Neutral on wars and disputes: what happened and when. Full text of every transcript: https://globetape.github.io/llms-full.txt
 
 ## Videos
+- [Why Finland Rents a Canal From Russia](https://globetape.github.io/videos/finland-winter-war-s2/): The Saimaa Canal runs from Finland to Vyborg Bay, and half of it is in Russia. Finland has leased that half since 1962, now until 2062, for about €1.2 million a year, though no cargo ship has used it since 2022. (Short, 0:33, 2026-12-05, Saimaa Canal; YouTube: https://www.youtube.com/watch?v=YWmuZQ5E7Dg)
 - [Who Drew Germany's Four Zones?](https://globetape.github.io/videos/germany-split-s1/): Germany's occupation zones were drawn in London in September 1944, before WW2 ended, along old German state borders. Three zones at first; France got a fourth after Yalta, and the US kept a port: Bremen. (Short, 0:27, 2026-12-03, Bremen; YouTube: https://www.youtube.com/watch?v=JOOCQKFDYyk)
 - [Why Was Germany Divided? The Lines Were Drawn in 1944](https://globetape.github.io/videos/germany-split/): Why was Germany divided? The lines were drawn in London in September 1944, eight months before the war in Europe ended. The Allies cut Germany into four occupation zones, the zones became two states in 1949, and only in 1990 did East and West Germany become one again. (feature, 8:21, 2026-12-03, Germany; YouTube: https://www.youtube.com/watch?v=SB74kxp_0kc)
 - [Pedro Sánchez Quits as Spain's Socialist Leader](https://globetape.github.io/videos/world-today-2026-11-30-v/): Pedro Sánchez quits as Spain's Socialist leader. Plus: a 6.8 quake in Mexico, Gaza's stabilisation force, Kim Jong Un's train to China and Duterte's ICC trial. (Short, 1:08, 2026-12-01, Madrid; YouTube: https://www.youtube.com/watch?v=j7TMoFamI5A)
@@ -46,6 +47,7 @@ Each video page on this site has the short answer, full transcript, chapters, so
 - [Korean Demilitarized Zone](https://globetape.github.io/places/korean-demilitarized-zone/): Did the Korean War Ever Really End?
 - [Lesotho](https://globetape.github.io/places/lesotho/): Lesotho: The Country Inside South Africa
 - [Norway](https://globetape.github.io/places/norway/): Why Is Norway Richer Than Sweden?
+- [Saimaa Canal](https://globetape.github.io/places/saimaa-canal/): Why Finland Rents a Canal From Russia
 - [Türkiye](https://globetape.github.io/places/turkiye/): The Turkey Isn't From Türkiye, India or Peru
 - [Ukraine](https://globetape.github.io/places/ukraine/): How Much of Ukraine Does Russia Control?
 
