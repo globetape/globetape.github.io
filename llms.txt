@@ -5,6 +5,7 @@
 Each video page on this site has the short answer, full transcript, chapters, sources and map credits. Neutral on wars and disputes: what happened and when. Full text of every transcript: https://globetape.github.io/llms-full.txt
 
 ## Videos
+- [The Berlin Wall Didn't Split Berlin in Half](https://globetape.github.io/videos/germany-split-s2/): The Berlin Wall map most people picture is wrong: only 43 km of the Wall ran between East and West Berlin. The other 112 km went all the way around West Berlin, turning it into an island inside East Germany. (Short, 0:26, 2026-12-06, Berlin; YouTube: https://www.youtube.com/watch?v=fdeoQqudmN4)
 - [Why Finland Rents a Canal From Russia](https://globetape.github.io/videos/finland-winter-war-s2/): The Saimaa Canal runs from Finland to Vyborg Bay, and half of it is in Russia. Finland has leased that half since 1962, now until 2062, for about €1.2 million a year, though no cargo ship has used it since 2022. (Short, 0:33, 2026-12-05, Saimaa Canal; YouTube: https://www.youtube.com/watch?v=YWmuZQ5E7Dg)
 - [Who Drew Germany's Four Zones?](https://globetape.github.io/videos/germany-split-s1/): Germany's occupation zones were drawn in London in September 1944, before WW2 ended, along old German state borders. Three zones at first; France got a fourth after Yalta, and the US kept a port: Bremen. (Short, 0:27, 2026-12-03, Bremen; YouTube: https://www.youtube.com/watch?v=JOOCQKFDYyk)
 - [Why Was Germany Divided? The Lines Were Drawn in 1944](https://globetape.github.io/videos/germany-split/): Why was Germany divided? The lines were drawn in London in September 1944, eight months before the war in Europe ended. The Allies cut Germany into four occupation zones, the zones became two states in 1949, and only in 1990 did East and West Germany become one again. (feature, 8:21, 2026-12-03, Germany; YouTube: https://www.youtube.com/watch?v=SB74kxp_0kc)
@@ -36,9 +37,9 @@ Each video page on this site has the short answer, full transcript, chapters, so
 - [World Today](https://globetape.github.io/series/world-today/): Daily world news explained on the map. World Today takes you west to east through the day's international headlines, from elections and diplomacy to climate and earthquakes. Each English-language briefing shows where the stories happened and why the geography matters.
 
 ## Places
+- [Germany](https://globetape.github.io/places/germany/): The Berlin Wall Didn't Split Berlin in Half; Who Drew Germany's Four Zones?; Why Was Germany Divided? The Lines Were Drawn in 1944
 - [Panama](https://globetape.github.io/places/panama/): The Panama Canal Runs the “Wrong” Way; Why Panama Separated From Colombia; How the US Got the Panama Canal (and Gave It Back)
 - [Russia](https://globetape.github.io/places/russia/): Why Is It Called a Molotov Cocktail?; The Winter War: How Finland Lost a Tenth of Its Land; Kaliningrad: Why Does Russia Own It?
-- [Germany](https://globetape.github.io/places/germany/): Who Drew Germany's Four Zones?; Why Was Germany Divided? The Lines Were Drawn in 1944
 - [Spain](https://globetape.github.io/places/spain/): Pedro Sánchez Quits as Spain's Socialist Leader; Spain Election: Right-Wing Bloc Wins Majority
 - [United States](https://globetape.github.io/places/united-states/): Los Angeles Hit by Strongest Quake Since 2014; Russia Sold Alaska for 2 Cents an Acre
 - [Africa](https://globetape.github.io/places/africa/): The True Size of Africa: US, India and EU Fit

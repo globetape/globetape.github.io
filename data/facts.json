@@ -3,6 +3,46 @@
   "source": "https://globetape.github.io/facts/",
   "facts": [
     {
+      "label": "Total length of the Berlin Wall",
+      "value": "155.0 km",
+      "detail": "The full border fortifications around West Berlin, as recorded for 31 July 1989.",
+      "source": "Chronik der Mauer (Berlin Wall data, 31 Jul 1989)",
+      "video": "https://globetape.github.io/videos/germany-split-s2/",
+      "videoTitle": "The Berlin Wall Didn't Split Berlin in Half"
+    },
+    {
+      "label": "Wall between East and West Berlin",
+      "value": "43.1 km",
+      "detail": "Only this stretch ran through the city itself, separating the two halves of Berlin.",
+      "source": "Chronik der Mauer (Berlin Wall data, 31 Jul 1989)",
+      "video": "https://globetape.github.io/videos/germany-split-s2/",
+      "videoTitle": "The Berlin Wall Didn't Split Berlin in Half"
+    },
+    {
+      "label": "Outer ring around West Berlin",
+      "value": "111.9 km",
+      "detail": "The rest of the Wall ran between West Berlin and the surrounding East German countryside.",
+      "source": "Chronik der Mauer (Berlin Wall data, 31 Jul 1989)",
+      "video": "https://globetape.github.io/videos/germany-split-s2/",
+      "videoTitle": "The Berlin Wall Didn't Split Berlin in Half"
+    },
+    {
+      "label": "Watchtowers",
+      "value": "302",
+      "detail": "The number of observation towers along the Wall by 31 July 1989.",
+      "source": "Chronik der Mauer (Berlin Wall data, 31 Jul 1989)",
+      "video": "https://globetape.github.io/videos/germany-split-s2/",
+      "videoTitle": "The Berlin Wall Didn't Split Berlin in Half"
+    },
+    {
+      "label": "Width of the death strip",
+      "value": "Tens of metres",
+      "detail": "There is no single official figure for the width of the strip behind the Wall.",
+      "source": null,
+      "video": "https://globetape.github.io/videos/germany-split-s2/",
+      "videoTitle": "The Berlin Wall Didn't Split Berlin in Half"
+    },
+    {
       "label": "Length of the Saimaa Canal",
       "value": "43 km",
       "detail": "Nearly half of it runs through Russian territory leased to Finland, down to Vyborg Bay.",

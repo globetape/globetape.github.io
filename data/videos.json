@@ -8,9 +8,30 @@
     "tagline": "Every place on Earth has a story on tape. We hit rewind.",
     "founded": "2026-11"
   },
-  "updated": "2026-12-05T18:00:00Z",
-  "nextRelease": "2026-12-06T18:00:00Z",
+  "updated": "2026-12-06T18:00:00Z",
+  "nextRelease": null,
   "videos": [
+    {
+      "id": "germany-split-s2",
+      "youtubeId": "fdeoQqudmN4",
+      "title": "The Berlin Wall Didn't Split Berlin in Half",
+      "format": "shorts",
+      "series": "history",
+      "published": "2026-12-06T18:00:00Z",
+      "duration": 26,
+      "place": {
+        "name": "Berlin",
+        "country": "DE",
+        "lat": 52.5,
+        "lon": 13.4
+      },
+      "summary": "The Berlin Wall map most people picture is wrong: only 43 km of the Wall ran between East and West Berlin. The other 112 km went all the way around West Berlin, turning it into an island inside East Germany.",
+      "url": "https://globetape.github.io/videos/germany-split-s2/",
+      "sources": [
+        "Chronik der Mauer (Berlin Wall data, 31 Jul 1989)",
+        "Berlin Wall Foundation"
+      ]
+    },
     {
       "id": "finland-winter-war-s2",
       "youtubeId": "YWmuZQ5E7Dg",
